@@ -22,6 +22,7 @@ h2{font:400 17px/1.35 fut,Futura,sans-serif;color:#7a7a7a;margin:0 0 5px}p{margi
 hr{border:0;border-top:1px solid #ddd;margin:0 20px}
 .p{margin:6px 0 0;background:#f5f5f5;padding-bottom:18px}.p .t{margin:16px 0 0}.p.dark{background:#4d4b4c;color:#eee}.p.dark h2{color:#fff}
 .m{margin:32px 0}.g{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:4px 0}.g img{aspect-ratio:12/11;object-fit:cover;height:100%}.g.n img{aspect-ratio:auto}.g:not(.n){margin:4px 18px}
+main>.m,main>.p,main>.g.n,main>img,.din>.m{margin-left:18px;margin-right:18px}main>img,.din>img{width:calc(100% - 36px);margin-left:18px;margin-right:18px}main>.m:first-child,main>img:first-child{margin-top:18px!important}
 .btn{display:block;width:142px;margin:22px auto 48px;padding:12px 0;border:1px solid #bbb;border-radius:3px;text-align:center;font:13px play,serif;color:#5c5c5c;text-decoration:none}
 [data-slides]{position:relative;overflow:hidden}[data-slides] .sl{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .6s}[data-slides] .sl.on{opacity:1}
 [data-slides] button{position:absolute;top:50%;width:48px;height:60px;margin-top:-30px;border:0;background:none;font:30px os,sans-serif;color:#999}[data-testid=prevButton]{left:0}[data-testid=nextButton]{right:0}
