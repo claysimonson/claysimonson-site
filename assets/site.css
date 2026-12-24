@@ -1,0 +1,11 @@
+.hidden-during-prewarmup{visibility:visible!important}
+wix-dropdown-menu ul[id$=itemsContainer]{display:flex;margin:0;padding:0;list-style:none}
+wix-dropdown-menu ul[id$=itemsContainer]>li{width:148.4px;flex:none}
+wix-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+video{opacity:1!important;visibility:visible!important}
+.slide-on{display:block}
+[data-slides] .sl{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity 1s}
+[data-slides=fade] img.sl{object-fit:contain}
+[data-slides=box] img.sl{object-fit:cover;transition-duration:.4s}
+[data-slides] .sl.on{opacity:1;pointer-events:auto}
+[data-slides=fade]{cursor:pointer}
